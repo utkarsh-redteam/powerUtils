@@ -1,0 +1,13 @@
+[project]
+name = "youtube-downloader"
+version = "0.1.0"
+description = "Simple, elegant YouTube downloader with automatic yt-dlp setup"
+requires-python = ">=3.10"
+dependencies = [
+    "customtkinter>=5.2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
